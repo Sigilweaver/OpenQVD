@@ -14,6 +14,8 @@ binary file format, derived purely by binary analysis of publicly available
 sample files. The goal is a Rust reader and writer that the data science
 community can use without depending on any proprietary Qlik tooling.
 
+If OpenQVD is useful to you, starring the repo helps other people find it.
+
 The specification was developed against the
 [QVD-Sources](https://github.com/Sigilweaver/QVD-Sources) corpus - a curated
 collection of ~1,100 publicly available `.qvd` files gathered from GitHub.
